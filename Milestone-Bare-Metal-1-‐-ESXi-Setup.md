@@ -132,3 +132,52 @@ If any of your datastores weren't cleared out by previous students, you can dele
 
 
 
+
+***
+
+We will now create a virtual 480-WAN switch
+
+![image](https://github.com/user-attachments/assets/f4a7a72b-80bf-40a8-823f-697e0f04b893)
+
+
+Remove the uplink as we don't need it, add a name, and you're all set!
+
+![image](https://github.com/user-attachments/assets/15797039-38c6-4f68-80a4-4a986636355c)
+
+![image](https://github.com/user-attachments/assets/e7ac2971-aac3-48f3-8720-18466e95468f)
+
+
+Lastly we are creating a new port group for our new switch
+
+![image](https://github.com/user-attachments/assets/76161bc8-d698-4065-a517-a0d575e2333d)
+
+
+
+***
+
+
+## PT 4 Firewall
+
+
+We will now be creating a new firewall VM
+
+
+Select Create a new virtual machine 
+
+![image](https://github.com/user-attachments/assets/b6a43118-9512-4fea-9245-726810719671)
+
+
+Then set a name, compatibility, OS family, and OS version
+
+![image](https://github.com/user-attachments/assets/74456dd8-bb9b-4d38-b4fe-fcc6aad03109)
+
+
+We will store it on our datastore 2
+
+![image](https://github.com/user-attachments/assets/0d71a640-6d1d-4572-9aa4-a441c2c83f36)
+
+
+Now customize - make sure to thin provision
+
+![image](https://github.com/user-attachments/assets/5aabb726-f90d-4e89-ac2c-2307eec348ef)
+
