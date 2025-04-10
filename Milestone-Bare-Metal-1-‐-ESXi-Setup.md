@@ -47,5 +47,88 @@ Spam click f11
 
 ![{31676073-5F3F-472E-A2DC-FF9E210FBAB3}](https://github.com/user-attachments/assets/0346858c-c6ae-49e4-8793-76622d03ca10)
 
+Overwrite datastore
+
+![image](https://github.com/user-attachments/assets/1fd2c1bb-8b40-4326-9a6d-1d8a9fbcf9e0)
+
+
+![image](https://github.com/user-attachments/assets/a62745e7-546f-45ae-b8ec-bf1726ba50f8)
+
+
+set root password
+
+![image](https://github.com/user-attachments/assets/18020461-49eb-437e-b66d-8a9903c99b42)
+
+
+confirm install
+
+![image](https://github.com/user-attachments/assets/98cb3356-a55b-4290-8f77-04df4e507a00)
+
+
+Successs! now reboot (don't press f11)
+
+![image](https://github.com/user-attachments/assets/3f669cba-8415-4068-888c-1ded3caae09e)
+
+
+***
+
+When it is finished loading, press f2 and we will configure! (log in with root password)
+
+![image](https://github.com/user-attachments/assets/6e0626d7-33e9-4556-8ca0-82f99ce776e5)
+
+
+Start off by going into Configure Management Network.
+
+![image](https://github.com/user-attachments/assets/17f06f25-ec21-4831-98aa-c3a286503103)
+
+
+Go to Network Adapters and hit enter
+
+![image](https://github.com/user-attachments/assets/2130188b-3eed-47ee-80a3-1d8192296611)
+
+
+Make sure our connected one is selected
+
+![image](https://github.com/user-attachments/assets/92b30c63-6550-4f72-b768-a94f282ed714)
+
+
+Configure our IPv4 address to match our assigned address
+
+![image](https://github.com/user-attachments/assets/5c21ae7c-ac41-4a79-8a6b-4c54113c65c1)
+
+
+
+Restart our Management Network
+
+![image](https://github.com/user-attachments/assets/1b41c9c1-25b7-4516-a9b6-b111385ab675)
+
+![image](https://github.com/user-attachments/assets/d5748429-8455-437c-9434-82536f8a855c)
+
+
+
+***
+
+## PT 3 ESXI
+
+We can now head over to 192.168.3.208 
+
+![image](https://github.com/user-attachments/assets/a975df69-a722-4d9d-9a50-d31e07a57a27)
+
+
+Log in with your root account from IPMI
+
+![image](https://github.com/user-attachments/assets/d84db9fe-665c-4b30-a6ab-da752af4586e)
+
+
+
+For the sake of keeping track of things, ease, and good management, we will be renaming our datastores to match our super number - which can be done by right clicking on the datastore and clicking 'rename'
+
+![image](https://github.com/user-attachments/assets/ea4e48a5-49ce-44f5-bead-bc549efbde92)
+
+
+If any of your datastores weren't cleared out by previous students, you can delete them now and add a new one. Mine were fine so I was set to go!
+
+![image](https://github.com/user-attachments/assets/4b56f0b7-8421-4993-a65f-6fa6cf3b8548)
+
 
 
