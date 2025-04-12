@@ -394,45 +394,127 @@ The password is the same as Vyos.
 
 ![image](https://github.com/user-attachments/assets/68c4f54e-f9c1-4990-8671-083b8e6882d9)
 
+Then, restart as needed and switch from ISO.
+
+![image](https://github.com/user-attachments/assets/eb97342f-a1eb-48db-b043-e88074f05b07)
+
+
 
 
 Now that the installation is finished, we will be running a script for the base VM.
 
-`#!/bin/sh
-#script to prepare ubuntu desktop vm for linked cloning
-apt-get update
-apt-get upgrade
-#chrome remote desktop
-wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
-sudo apt install --assume-yes ./google-chrome-stable_current_amd64.deb
+`#!/bin/sh`
+`#script to prepare ubuntu desktop vm for linked cloning`
+`apt-get update`
+`apt-get upgrade`
+`#chrome remote desktop`
+`wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb`
+`sudo apt install --assume-yes ./google-chrome-stable_current_amd64.deb`
 
-wget https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb
-sudo apt install --assume-yes ./chrome-remote-desktop_current_amd64.deb
+`wget https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb`
+`sudo apt install --assume-yes ./chrome-remote-desktop_current_amd64.deb`
 
-#open ssh
-apt-get install -y open-vm-tools-desktop openssh-server
-cat /dev/null > /var/log/wtmp 
-cat /dev/null > /var/log/lastlog 
-rm -rf /tmp/*
-rm -rf /var/tmp/*
-rm -f /etc/ssh/ssh_host*
-rm -f /etc/udev/rules.d/70-persistent-net.rules
-cat <<EOL | sudo tee /etc/rc.local
-#!/bin/sh -e
-test -f /etc/ssh/ssh_host_dsa_key || dpkg-reconfigure openssh-server
-exit 0
-EOL
-echo xubuntu > /etc/hostname
-apt-get clean
-chmod +x /etc/rc.local
-systemctl stop apt-daily-upgrade.timer
-systemctl disable apt-daily-upgrade.timer
-systemctl stop apt-daily.timer
-systemctl disable apt-daily.timer
-sudo apt autoremove -y
-#truncate the machine id to avoid duplicate dhcp
-#OM fixes
-echo -n > /etc/machine-id
-rm /var/lib/dbus/machine-id
-ln -s /etc/machine-id /var/lib/dbus/machine-id`
+`#open ssh`
 
+`apt-get install -y open-vm-tools-desktop openssh-server`
+
+`cat /dev/null > /var/log/wtmp `
+
+`cat /dev/null > /var/log/lastlog `
+
+`rm -rf /tmp/*`
+
+`rm -rf /var/tmp/*`
+
+`rm -f /etc/ssh/ssh_host*`
+
+`rm -f /etc/udev/rules.d/70-persistent-net.rules`
+
+`cat <<EOL | sudo tee /etc/rc.local`
+
+`#!/bin/sh -e`
+
+`test -f /etc/ssh/ssh_host_dsa_key || dpkg-reconfigure openssh-server`
+
+`exit 0`
+
+`EOL`
+
+`echo xubuntu > /etc/hostname`
+
+`apt-get clean`
+
+`chmod +x /etc/rc.local`
+
+`systemctl stop apt-daily-upgrade.timer`
+
+`systemctl disable apt-daily-upgrade.timer`
+
+`systemctl stop apt-daily.timer`
+
+`systemctl disable apt-daily.timer`
+
+`sudo apt autoremove -y`
+
+`#truncate the machine id to avoid duplicate dhcp`
+
+`#OM fixes`
+
+`echo -n > /etc/machine-id`
+
+`rm /var/lib/dbus/machine-id`
+
+`ln -s /etc/machine-id /var/lib/dbus/machine-id`
+
+
+![image](https://github.com/user-attachments/assets/ac9149e8-0555-43cf-9739-f98a1cbc04fb)
+
+![image](https://github.com/user-attachments/assets/4d5bd216-5fc7-4ff1-a664-d904cc1fe749)
+
+![image](https://github.com/user-attachments/assets/df13879b-10a7-485b-b55a-8ab86b447aeb)
+
+![image](https://github.com/user-attachments/assets/9d52ebdf-0cef-44e3-9cc1-6a00eb91ca89)
+
+![image](https://github.com/user-attachments/assets/cec8aeae-e0a2-4ab0-8987-e76119b3cf27)
+
+
+Take a Snapshot.
+
+![image](https://github.com/user-attachments/assets/cb6687ec-0171-4fb6-80c5-343342951e10)
+
+
+Change your network adapter to WAN.
+
+![image](https://github.com/user-attachments/assets/fcf70678-1983-4cd8-8334-07e19691a213)
+
+Now, enter back into our box.
+
+
+***
+
+
+Configure our IP for our Xubuntu.
+
+![image](https://github.com/user-attachments/assets/f1e689c6-9c69-4614-8662-25659318038b)
+
+![image](https://github.com/user-attachments/assets/e111d0af-4f5f-474b-85db-2af53639cfe0)
+
+And you're done!
+
+
+
+***
+
+
+Checks:
+
+![image](https://github.com/user-attachments/assets/9ecb0a4c-4243-48ea-8bee-a64b61b0edee)
+
+
+![image](https://github.com/user-attachments/assets/cfdd359a-4a95-4e71-a4ad-806d8e143c00)
+
+
+![image](https://github.com/user-attachments/assets/3a6d34ad-3d52-4440-a8f0-5a5828964770)
+
+
+![image](https://github.com/user-attachments/assets/bde5c2fc-6b16-4f3e-a089-70692b450f61)
