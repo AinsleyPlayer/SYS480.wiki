@@ -214,7 +214,7 @@ pointing to vyos:10.0.17.2 initially
 
 ![image](https://github.com/user-attachments/assets/827464e7-491a-462d-893a-e2c807953e32)
 
-![image](https://github.com/user-attachments/assets/1c683421-85f7-4d8e-a131-346f959dcc8d)
+![image](https://github.com/user-attachments/assets/18d268fc-c889-41b8-a206-ac7beffffc15)
 
 
 3. router should be 10.0.17.2
@@ -227,6 +227,11 @@ pointing to vyos:10.0.17.2 initially
 ![image](https://github.com/user-attachments/assets/903d3f24-71f7-4bc4-b7c8-e23ed374c05f)
 
 
+![image](https://github.com/user-attachments/assets/edc87eed-73f3-429b-a82d-e76391a49aa6)
+
 * make sure to create a named domain admin (yourname-adm.yourlastname.local)
 
+![image](https://github.com/user-attachments/assets/0a559d01-daae-4073-a74d-22bea3a573f8)
+
+![image](https://github.com/user-attachments/assets/2cbb09df-9746-4125-8840-4fafcd0911a7)
 
