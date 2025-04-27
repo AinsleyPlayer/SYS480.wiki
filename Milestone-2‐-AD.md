@@ -82,8 +82,17 @@ Restart when prompted.
 
 * Right click in host console, guest OS - install vmware tools, this mounts to VM, then run in OS
 
+![image](https://github.com/user-attachments/assets/5ab1ec8a-e2da-40f7-a285-40867b72c263)
+
 1. Typical is fine
 
+![image](https://github.com/user-attachments/assets/a2246d58-6662-4294-b4ec-b2b4d17c8cc1)
+ 
+![image](https://github.com/user-attachments/assets/27fe9b7e-6370-4adf-b690-f948e4e0cf31)
+
+And install. 
+
+This will require a restart, so do that.
 
 ***
 
@@ -91,15 +100,115 @@ Restart when prompted.
 
 After you have installed all updates, VMWare tools, and restarted, then pull down the following Sysprep script: Sysprep script link: https://tinyurl.com/480sysprep 
 
-* Use wget to download the file
+* Use wget to download the file (or copy and paste into ISE)
 
 * It’s highly recommended to run each line individually in order
+
+(remember the password)
+![image](https://github.com/user-attachments/assets/9ac38b0d-d574-4f55-aaa6-cc0b68551515)
 
 1. Some lines are commented, uncomment them before running
 
 * When you reach the following command, stop and reboot ‘C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml’
 
+When run, you may encounter a pop-up saying ‘sysprep tool is already running’, reboot again and run that sysprep command again manually (close the sysprep popup mentioned earlier)
+
+* Once you are booting into a normal windows login screen and can no longer enter audit mode, your sysprep has completed
+
+* Finally, shut down and remove the CD/ISO from the VM in VM settings in ESXI
+
+![image](https://github.com/user-attachments/assets/a6714646-8293-497f-932e-a94bdd9de4b8)
+
+* Make sure you’re VM is powered off and take a snapshot, name it ‘Base’
+
+![image](https://github.com/user-attachments/assets/89dd4ecf-0e6f-4c7e-9282-c600b7cfa0b9)
+
+
+You’re done! You now have a clean snapshot of a Windows Server 19 we will use in future labs. You will also continue to use the VM now to set up your DC1, but having that clean snapshot is crucial, especially for future deployment/provisioning labs. Hold on to that clean snapshot, but moving forward we will continue with this VM as normal for setting up AD.
 
 
 
+***
 
+# AD Setup
+
+For this part, there is no demo and I won’t outline the steps other than basic deliverables. You are expected to do the AD setup remotely from your Xubuntu management box via powershell commands and document all of them!
+
+* Using your new baseline (make sure you have that Base snapshot), start it up and then access it only via SSH from your Xubuntu 
+
+![image](https://github.com/user-attachments/assets/ac72057f-71e6-4a55-8c40-5f69b6115d2f)
+
+* Add the Administrative user password
+
+![image](https://github.com/user-attachments/assets/2ecbcb98-8f7d-46b2-90ec-ce0ffde14b84)
+
+* Change the segment to 480-WAN give it an ip of 10.0.17.4/24 and a hostname of dc1, you will want DNS and Gateway 
+
+pointing to vyos:10.0.17.2 initially
+
+(run the command sconfig)
+
+![image](https://github.com/user-attachments/assets/84b45e45-bd10-41ae-b54e-0312aab243e8)
+
+![image](https://github.com/user-attachments/assets/d60f2840-1131-4f54-afae-64d630634022)
+
+* Do remember to rename the computer before installing the forest if you didn't set it already.
+
+![image](https://github.com/user-attachments/assets/1315adff-b1c1-42a1-bcfd-5362686c6323)
+
+![image](https://github.com/user-attachments/assets/5592ce1c-fec1-4459-9fd9-702d1ba4d9df)
+
+![image](https://github.com/user-attachments/assets/3c603a51-72d3-4fb8-ae82-7396acfe23e7)
+
+
+
+***
+# AD Cont
+
+* Complete configuration using powershell/ssh from xubuntu-wan
+
+1. Document all commands in your tech journal!
+
+![image](https://github.com/user-attachments/assets/2f3b71d3-ffc3-4f9f-b403-fdd6658445ae)
+
+* install adds (yourname.local)
+
+![image](https://github.com/user-attachments/assets/a1458056-f6d8-4f98-b288-d960898320c1)
+
+
+* install DNS
+
+![image](https://github.com/user-attachments/assets/6a75d15b-1ee3-43a3-ae67-10e06e50d16d)
+
+
+***
+
+* create A and PTR entries for 
+![image](https://github.com/user-attachments/assets/66fea955-75ab-43db-8277-8e67261b3999)
+(enter info when prompted)
+
+1. vcenter.yourname.local at 10.0.17.3
+2. 480-fw as 10.0.17.2
+3. xubuntu-wan at 10.0.17.100
+4. dc1 (just PTR needs to be added) at 10.0.17.4
+
+![image](https://github.com/user-attachments/assets/8a1298e5-b030-4328-9da3-22644c868867)
+
+
+***
+
+* enable remote desktop via powershell
+
+![image](https://github.com/user-attachments/assets/e983e9fc-558e-4898-9fc4-81119fd977c7)
+
+* install dhcp services
+
+
+
+1. this is a good [reference](https://medium.com/@droidmlwr/install-ad-ds-dns-and-dhcp-using-powershell-on-windows-server-2016-ac331e5988a7)
+2. create a dhcp scope from 10.0.17.101-150
+3. router should be 10.0.17.2
+4. dns server should be 10.0.17.4
+
+
+* make sure to create a named domain admin (yourname-adm.yourlastname.local)
