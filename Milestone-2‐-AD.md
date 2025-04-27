@@ -192,7 +192,7 @@ pointing to vyos:10.0.17.2 initially
 3. xubuntu-wan at 10.0.17.100
 4. dc1 (just PTR needs to be added) at 10.0.17.4
 
-![image](https://github.com/user-attachments/assets/8a1298e5-b030-4328-9da3-22644c868867)
+![image](https://github.com/user-attachments/assets/c76264eb-e72a-4c98-8ecb-843c052d6b77)
 
 
 ***
