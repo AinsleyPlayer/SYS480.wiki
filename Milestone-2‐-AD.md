@@ -163,7 +163,7 @@ pointing to vyos:10.0.17.2 initially
 
 
 ***
-# AD Cont
+# AD Cont (DNS & DHCP)
 
 * Complete configuration using powershell/ssh from xubuntu-wan
 
@@ -203,12 +203,27 @@ pointing to vyos:10.0.17.2 initially
 
 * install dhcp services
 
+![image](https://github.com/user-attachments/assets/6af544b3-3713-4569-814a-2f0633680383)
 
+![image](https://github.com/user-attachments/assets/5cd889b1-eed1-4098-9958-99bc7bc07952)
 
 1. this is a good [reference](https://medium.com/@droidmlwr/install-ad-ds-dns-and-dhcp-using-powershell-on-windows-server-2016-ac331e5988a7)
 2. create a dhcp scope from 10.0.17.101-150
+
+![image](https://github.com/user-attachments/assets/ef7b1151-9115-4c66-92ee-64893ec694c4)
+
+![image](https://github.com/user-attachments/assets/827464e7-491a-462d-893a-e2c807953e32)
+
+![image](https://github.com/user-attachments/assets/1c683421-85f7-4d8e-a131-346f959dcc8d)
+
 3. router should be 10.0.17.2
 4. dns server should be 10.0.17.4
 
+![image](https://github.com/user-attachments/assets/491d9a0e-8ef7-4924-8c07-3c2d324e3e85)
+
+
+![image](https://github.com/user-attachments/assets/903d3f24-71f7-4bc4-b7c8-e23ed374c05f)
 
 * make sure to create a named domain admin (yourname-adm.yourlastname.local)
+
+
