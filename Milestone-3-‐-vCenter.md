@@ -36,9 +36,11 @@ Ensure proper connection to & configuration of your domain
 
 
 * Create DNS records for your vCenter & ESXi (if you haven’t done so already)
-	
+
+(See Milestone 2)
 
 * Time server settings sync between host & DC are very important!
+
 
 1. Ensure your ESXI host is synched to ntp.org
 
@@ -46,11 +48,18 @@ Ensure proper connection to & configuration of your domain
 
 > Go to services, find NTP service, ensure it is started and set to start/stop with host
 
+![image](https://github.com/user-attachments/assets/e49802d7-dcd3-4963-bf4c-08c504b80fd8)
 
+![image](https://github.com/user-attachments/assets/b28fbbae-405b-4384-ab32-f61d096f21e8)
+
+![image](https://github.com/user-attachments/assets/ee3cc7f9-2dff-4bc6-b195-8b9321387487)
 
 * On MGMT1 - Mount your VCSA ISO (you should have downloaded this to your ESXi datastore at the start of this lab!)
 
 1. Make sure that your CDROM is connected
+
+![image](https://github.com/user-attachments/assets/86d8dfee-9224-49c0-b1dd-d4d4a0a0c727)
+
 
 2. Once mounted you can navigate to /media/user/VMWare VCSA/vcsa-ui-installer/lin64
 
@@ -67,18 +76,7 @@ We will now mount it (if it does not do that already).
 
 
 
-* Run through installer (this may take some time, 2 stages…)
-
-![image](https://github.com/user-attachments/assets/c776ee55-5386-47d5-ad0a-5dabae55680c)
-
-![image](https://github.com/user-attachments/assets/a4ac42f0-73d2-4784-8783-24e0dbdac45e)
-
-![image](https://github.com/user-attachments/assets/c9c9c71c-2bbe-4e1c-a3f5-010519bc2fe8)
-
-
-
-
-
+* Run through the installer (this may take some time, 2 stages…)
 1. Thin Disk!!, select the new datastore you created (if you have it)
 
 2. Be careful, don’t lose your VCSA root pass OR default SSO admin pass!!
@@ -86,6 +84,38 @@ We will now mount it (if it does not do that already).
 > You can re-use the same pass for both
 
 > Ryan can’t reset it for you
+
+
+
+![image](https://github.com/user-attachments/assets/c776ee55-5386-47d5-ad0a-5dabae55680c)
+
+![image](https://github.com/user-attachments/assets/a4ac42f0-73d2-4784-8783-24e0dbdac45e)
+
+![image](https://github.com/user-attachments/assets/c9c9c71c-2bbe-4e1c-a3f5-010519bc2fe8)
+
+![image](https://github.com/user-attachments/assets/dfeab7b3-6c1d-4ed4-a7cf-e3fc915947fa)
+
+![image](https://github.com/user-attachments/assets/2f826c99-ef1e-4606-baa5-a7a82d540f08)
+
+![image](https://github.com/user-attachments/assets/fa676019-50b1-4901-9c3a-b47186fdbcfa)
+
+![image](https://github.com/user-attachments/assets/0db1550d-432f-4ad9-b85d-408e0988f54b)
+
+![image](https://github.com/user-attachments/assets/0c854811-b305-44be-8f10-25f408e396b4)
+
+![image](https://github.com/user-attachments/assets/48787e01-24f2-437c-ac09-3f8f393228bd)
+
+***
+
+Troubleshooting: I was getting a "Failed to get an ssl thumbprint of the target server certificate / Could not get certificate fingerprint from host" error when trying to get past vCenter Server deployment target. To fix this I made an Outbound and Inbound Firewall rule that allowed port 443 through, which fixed my issue. 
+
+![image](https://github.com/user-attachments/assets/2cd08e1e-bda3-45ee-b65f-7fd35020fbef)
+
+
+![image](https://github.com/user-attachments/assets/88f6721a-5e3c-450d-bd6d-c7dd3249cf6a)
+
+
+***
 
 
 
