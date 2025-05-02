@@ -136,5 +136,36 @@ Troubleshooting: I was getting a "Failed to get an ssl thumbprint of the target 
 
 
 
+***
+
+## vSphere
+
+We will start off by adding a new Datacenter for our vSphere Client.
+
+![image](https://github.com/user-attachments/assets/0b11b880-e20f-4967-9252-763875875ef4)
+
+![image](https://github.com/user-attachments/assets/8f126c34-8f0e-4763-b833-10294fcc9a0a)
+
+
+Next we will add a host to our datacenter.
+
+![image](https://github.com/user-attachments/assets/9288bc31-46f0-47e9-8f19-964208d7032e)
+
+![image](https://github.com/user-attachments/assets/b1d2387b-1754-40ad-9f15-1c72af3f8c35)
+
+![image](https://github.com/user-attachments/assets/f9205233-aa7d-48fd-82cd-8cb1c937c809)
+
+![image](https://github.com/user-attachments/assets/10190290-f04d-44f1-aad3-ca1624ec02c3)
+
+![image](https://github.com/user-attachments/assets/8bb2b5c9-23f2-427d-9636-a90856e9746c)
+
+![image](https://github.com/user-attachments/assets/504f69a6-ddcc-470c-9d8d-922c0188b33f)
+
+![image](https://github.com/user-attachments/assets/8431c2f0-34e1-43c4-a824-5494b220017d)
+
+
+
 This lab will pause here and continue in a mini lab that will be tacked onto next week to give some breathing room, but we aren’t done with vCenter! We still need to integrate SSO and do some updates.
+
+
 
