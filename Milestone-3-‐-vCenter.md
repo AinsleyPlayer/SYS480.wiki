@@ -132,6 +132,9 @@ Troubleshooting: I was getting a "Failed to get an ssl thumbprint of the target 
 
 ***
 
+![image](https://github.com/user-attachments/assets/a92c22c0-e550-4948-b6b7-35498095b52c)
+
+
 
 This lab will pause here and continue in a mini lab that will be tacked onto next week to give some breathing room, but we aren’t done with vCenter! We still need to integrate SSO and do some updates.
 
