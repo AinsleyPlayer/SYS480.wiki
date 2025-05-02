@@ -135,6 +135,3 @@ Troubleshooting: I was getting a "Failed to get an ssl thumbprint of the target 
 
 This lab will pause here and continue in a mini lab that will be tacked onto next week to give some breathing room, but we aren’t done with vCenter! We still need to integrate SSO and do some updates.
 
-
-Take a quick demo video that shows the running VMs. Upload this video in your text submission or provide a link to your video hosted on google drive or github.
-Include in your video a walk through of your techjournal
