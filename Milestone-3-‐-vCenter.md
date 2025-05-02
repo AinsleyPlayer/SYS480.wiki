@@ -105,6 +105,8 @@ We will now mount it (if it does not do that already).
 
 ![image](https://github.com/user-attachments/assets/48787e01-24f2-437c-ac09-3f8f393228bd)
 
+
+
 ***
 
 Troubleshooting: I was getting a "Failed to get an ssl thumbprint of the target server certificate / Could not get certificate fingerprint from host" error when trying to get past vCenter Server deployment target. To fix this I made an Outbound and Inbound Firewall rule that allowed port 443 through, which fixed my issue. 
