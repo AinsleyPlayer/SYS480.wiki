@@ -163,6 +163,7 @@ Next we will add a host to our datacenter.
 
 ![image](https://github.com/user-attachments/assets/8431c2f0-34e1-43c4-a824-5494b220017d)
 
+![image](https://github.com/user-attachments/assets/47950bfa-b264-4d2b-8c02-1569eef63496)
 
 
 This lab will pause here and continue in a mini lab that will be tacked onto next week to give some breathing room, but we aren’t done with vCenter! We still need to integrate SSO and do some updates.
