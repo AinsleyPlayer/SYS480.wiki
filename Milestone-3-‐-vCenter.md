@@ -1,3 +1,6 @@
+Here is another reference that is more severe in documentation:
+https://github.com/AinsleyPlayer/SYS350-FA-2024/wiki/Milestone-2-%E2%80%90-AD,-vCenter,-and-SSO-Integration
+
 # Requirements
 
 The rough steps you will take, document and test include:
@@ -104,6 +107,10 @@ We will now mount it (if it does not do that already).
 ![image](https://github.com/user-attachments/assets/0c854811-b305-44be-8f10-25f408e396b4)
 
 ![image](https://github.com/user-attachments/assets/48787e01-24f2-437c-ac09-3f8f393228bd)
+
+![image](https://github.com/user-attachments/assets/2fd373b1-03f7-4cff-b846-46032481b5b4)
+
+![image](https://github.com/user-attachments/assets/a2c1b2f2-3446-4660-ac9f-0e29a16eb2c1)
 
 
 
