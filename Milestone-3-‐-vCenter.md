@@ -110,6 +110,12 @@ We will now mount it (if it does not do that already).
 
 ![image](https://github.com/user-attachments/assets/2fd373b1-03f7-4cff-b846-46032481b5b4)
 
+
+3. Create your default vcenter domain & admin
+
+> administrator@vsphere.local is a good default
+
+
 ![image](https://github.com/user-attachments/assets/a2c1b2f2-3446-4660-ac9f-0e29a16eb2c1)
 
 
@@ -126,13 +132,6 @@ Troubleshooting: I was getting a "Failed to get an ssl thumbprint of the target 
 
 ***
 
-
-
-
-
-3. Create your default vcenter domain & admin
-
-> administrator@vsphere.local is a good default
 
 This lab will pause here and continue in a mini lab that will be tacked onto next week to give some breathing room, but we aren’t done with vCenter! We still need to integrate SSO and do some updates.
 
