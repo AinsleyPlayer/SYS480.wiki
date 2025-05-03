@@ -2,11 +2,26 @@
 
 * License vCenter and vsphere/esxi if you haven’t already
 
+![image](https://github.com/user-attachments/assets/01ec6e01-88f2-4b2a-aabf-1180cf2def6f)
+
 * Install vscode on xubuntu-wan as well as the powershell extension
 
 * Build a module skeleton as described [here](https://drive.google.com/file/d/1kbNHpB3e33u4uKJHXUu23PisHxQAWj9y/view?usp=sharing)
 
+
+![image](https://github.com/user-attachments/assets/26121a1d-dc16-4f77-9af2-7252ea2decca)
+
+![image](https://github.com/user-attachments/assets/1a03c287-b04f-4487-9438-eb39cf3e5e25)
+
+![image](https://github.com/user-attachments/assets/c3e3f991-3dc4-4413-951b-c166449a57d5)
+
+![image](https://github.com/user-attachments/assets/59832035-fc61-431e-a0a7-27bdce168099)
+
+![image](https://github.com/user-attachments/assets/c0b14100-d2a1-460d-8302-f9655cb86994)
+
 * Implement or improve upon the functions demonstrated
+
+![image](https://github.com/user-attachments/assets/634a1db9-24b6-45a6-a69c-d3dc5d2d6897)
 
 * Using what you know about PowerCLI now add functions to your 480Utils.psm1 module that allow you to do the following:
 
@@ -62,44 +77,3 @@ Proof Check Rubric
 licensed for vCenter and vsphere
 create a linked clone
 show your code
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
