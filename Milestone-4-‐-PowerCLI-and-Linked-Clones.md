@@ -95,8 +95,17 @@ Troubleshooting: when trying to just type in my password for ainsley-adm into Co
 
 ![image](https://github.com/user-attachments/assets/6626252b-0453-4a7f-a0f6-ace5d2ed7631)
 
+![image](https://github.com/user-attachments/assets/6f1dc13f-a3b5-4a14-a6a4-babb21625a6e)
 
+![image](https://github.com/user-attachments/assets/2a021e63-06f6-4c55-9b76-9609788cefdc)
 
+![image](https://github.com/user-attachments/assets/5b18170e-aebf-46df-a3bf-e42ee5f18e82)
+
+![image](https://github.com/user-attachments/assets/5db43523-f92f-4705-a8b2-8fc01029126d)
+
+![image](https://github.com/user-attachments/assets/37828bbf-f9c8-408e-a7a9-5e01fa1a847e)
+
+![image](https://github.com/user-attachments/assets/758e4323-cd24-45d6-bce7-b7d8a51c5b86)
 
 
 
