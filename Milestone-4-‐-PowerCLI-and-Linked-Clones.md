@@ -109,24 +109,84 @@ Troubleshooting: when trying to just type in my password for ainsley-adm into Co
 
 
 
+***
 
+# Code
 
+## Clone Xubuntu
+![image](https://github.com/user-attachments/assets/2cb6ac5e-f5bc-48a2-8213-d0c87e300440)
 
+![image](https://github.com/user-attachments/assets/d2a09842-10cd-4a25-b6d0-15f086a70159)
+
+![image](https://github.com/user-attachments/assets/76a20065-1f5d-42a9-8553-ff18157affd2)
+
+## Clone 480
+
+![image](https://github.com/user-attachments/assets/e3f0d83a-1b5b-46d3-8058-6e60e8575b8c)
+
+![image](https://github.com/user-attachments/assets/01acaeef-b1ab-43e7-9e08-f6794f869c0e)
 
 
 
 ### Deliverables (1 point)
 A professional video demonstration that shows the following deliverables.  Make sure to include voice.
 Technical Deliverables
-From 4.2
-Deliverable 2.  Show the extracted base VMs from vyos, dc1, and ubuntu.  Show the code you used to perform that extraction with a sample run.
+
+## Clone Xubuntu
+![image](https://github.com/user-attachments/assets/2cb6ac5e-f5bc-48a2-8213-d0c87e300440)
+
+![image](https://github.com/user-attachments/assets/d2a09842-10cd-4a25-b6d0-15f086a70159)
+
+![image](https://github.com/user-attachments/assets/76a20065-1f5d-42a9-8553-ff18157affd2)
+
+## Clone 480
+
+![image](https://github.com/user-attachments/assets/e3f0d83a-1b5b-46d3-8058-6e60e8575b8c)
+
+![image](https://github.com/user-attachments/assets/01acaeef-b1ab-43e7-9e08-f6794f869c0e)
+
+
+***
+# Server Base VM and Linked Clone
+
+
+We are going to start off by making some folders in vSphere.
+
+![image](https://github.com/user-attachments/assets/c06316fa-70b4-4778-93b5-3f2de9ae4ba7)
+
+![image](https://github.com/user-attachments/assets/40d69e37-99d2-435e-8682-5552fadb89ef)
+
+![image](https://github.com/user-attachments/assets/7afac75d-52e3-4c01-80bc-64b37c26b1f5)
+
+Within the PROD folder, we will put everything that's currently in production, and in the BASEVM folder will be all of our bases. 
+
+![image](https://github.com/user-attachments/assets/f7ea29a4-f856-473a-bac4-05105158e600)
+
+
+## Now we will make a new ubuntu server
+
+I downloaded the newest ubuntu server - Ubuntu Server 24.04.2 LTS, then uploaded it to datastore 2.
+
+![image](https://github.com/user-attachments/assets/7ba5ebef-132b-46de-be76-04e4c27e17f8)
+
+
+We want to power on the box, make some basic configurations, then turn it off and take a snapshot to use for a base in the future. 
+
+![image](https://github.com/user-attachments/assets/7343d834-88c3-42ed-91a1-937e346038fd)
+
+(Password is Passw0rd!)
+
+![image](https://github.com/user-attachments/assets/39e60657-9ac2-4f74-9704-49d15e71c99f)
+
+![image](https://github.com/user-attachments/assets/bf8a28f6-4c29-4763-a29c-2ee0b9a47eff)
+
+
+![image](https://github.com/user-attachments/assets/b858c2e8-c60c-4ce8-870e-bda799f435e9)
+
+![image](https://github.com/user-attachments/assets/954f4d22-0556-4c0d-a630-1a2d8d31cf16)
 
 4.3
 Show the running linked clones. It should pick up a DHCP ip address on 480-WAN
 
 
-Milestone Proof
-Refer to the following [video](https://drive.google.com/file/d/11faQmK4z9Ys1sIVCFFboCJyU0FvIb245/view?usp=sharing).
 
-Technical Documentation (1 point)
-Include in your video a walkthrough of all the documentation created in support of this milestone to include a walkthrough of your chronological reflections.
