@@ -89,6 +89,11 @@ Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
 Troubleshooting: when trying to just type in my password for ainsley-adm into Connect-VIServer -Server $vcenter, it wouldn't accept it, but running ainsley-adm@ainsley.local, ran just as I needed!
 ***
 
+![image](https://github.com/user-attachments/assets/20aba1d3-d48b-4527-aeed-cb9d46771190)
+
+![image](https://github.com/user-attachments/assets/6d4037a5-d1a8-4a14-8dbd-57c2a5b921e0)
+
+![image](https://github.com/user-attachments/assets/6626252b-0453-4a7f-a0f6-ace5d2ed7631)
 
 
 
