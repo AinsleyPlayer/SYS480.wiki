@@ -185,6 +185,18 @@ We want to power on the box, make some basic configurations, then turn it off an
 
 ![image](https://github.com/user-attachments/assets/954f4d22-0556-4c0d-a630-1a2d8d31cf16)
 
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/747d9d0b-86f0-4109-b5f1-39e9ed4438a9)
+
+![image](https://github.com/user-attachments/assets/20954234-e7ea-4447-aec7-cb2075f27345)
+
+![image](https://github.com/user-attachments/assets/99ca9871-0791-42fb-af5d-eb241a539294)
+
+
 4.3
 Show the running linked clones. It should pick up a DHCP ip address on 480-WAN
 
